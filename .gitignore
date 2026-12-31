@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+MUJOCO_LOG.TXT
+*.jsonl
+.DS_Store
+local-results*.json

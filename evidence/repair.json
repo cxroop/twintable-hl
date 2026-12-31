@@ -1,0 +1,258 @@
+{
+  "panel": "32 public earbud stress trials including 24 steep approaches, deliberately enriched for collisions. Separate five-task smoke test on seed 8.",
+  "selection": "C",
+  "entries": {
+    "idle": {
+      "bytes": 101,
+      "sha256": "b477d6be675405989c954b0985cda951ddbf01de7fc336f5cd2173831847eb67",
+      "passed": 0,
+      "max_ticks": 30
+    },
+    "policy": {
+      "bytes": 3274,
+      "sha256": "e0c2c6828c94756515987e1d00b4753c7d5509d7fe8c56d4a6a04e8f85c35c84",
+      "passed": 10,
+      "max_ticks": 1322
+    },
+    "C": {
+      "bytes": 3274,
+      "sha256": "eb6f3f549c0d30b3ac67023eed6716b98133c1da3a133870f7a4cd8f2feb8d55",
+      "passed": 32,
+      "max_ticks": 1423,
+      "public_smoke": 5
+    },
+    "D": {
+      "bytes": 3465,
+      "sha256": "898ddbe562890455de3ee28a771f9e0494616fb20f83493519e8f5b6cf24667c",
+      "passed": 32,
+      "max_ticks": 1414,
+      "public_smoke": 5
+    }
+  },
+  "cases": [
+    {
+      "shift": false,
+      "public_seed": 809,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": false,
+      "public_seed": 842,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": false,
+      "public_seed": 905,
+      "old": "ok",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": false,
+      "public_seed": 8,
+      "old": "ok",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": false,
+      "public_seed": 3128,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": false,
+      "public_seed": 3109,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": false,
+      "public_seed": 3008,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": false,
+      "public_seed": 3102,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": false,
+      "public_seed": 3001,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": false,
+      "public_seed": 3058,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": false,
+      "public_seed": 3004,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": false,
+      "public_seed": 3064,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": false,
+      "public_seed": 3141,
+      "old": "ok",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": false,
+      "public_seed": 3036,
+      "old": "ok",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": false,
+      "public_seed": 3104,
+      "old": "ok",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": false,
+      "public_seed": 3176,
+      "old": "ok",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": true,
+      "public_seed": 809,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": true,
+      "public_seed": 842,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": true,
+      "public_seed": 905,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": true,
+      "public_seed": 8,
+      "old": "ok",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": true,
+      "public_seed": 3109,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": true,
+      "public_seed": 3008,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": true,
+      "public_seed": 3004,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": true,
+      "public_seed": 3102,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": true,
+      "public_seed": 3064,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": true,
+      "public_seed": 3140,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": true,
+      "public_seed": 3001,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": true,
+      "public_seed": 3128,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": true,
+      "public_seed": 3164,
+      "old": "lid before insertion",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": true,
+      "public_seed": 3139,
+      "old": "ok",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": true,
+      "public_seed": 3176,
+      "old": "ok",
+      "revised": "ok",
+      "alternate": "ok"
+    },
+    {
+      "shift": true,
+      "public_seed": 3141,
+      "old": "ok",
+      "revised": "ok",
+      "alternate": "ok"
+    }
+  ]
+}

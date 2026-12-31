@@ -1,0 +1,566 @@
+{
+  "baseline": {
+    "bytes": 101,
+    "sha256": "b477d6be675405989c954b0985cda951ddbf01de7fc336f5cd2173831847eb67"
+  },
+  "baseline_wins": 0,
+  "candidate": {
+    "bytes": 3274,
+    "sha256": "e0c2c6828c94756515987e1d00b4753c7d5509d7fe8c56d4a6a04e8f85c35c84"
+  },
+  "cells": {
+    "bud/shifted": {
+      "baseline": {
+        "failures": {
+          "no physical lift": 128
+        },
+        "over_99": false,
+        "range": {
+          "images": [
+            0,
+            0
+          ],
+          "ticks": [
+            30,
+            30
+          ]
+        },
+        "rate": 0.0,
+        "seconds": 6.476,
+        "wins": 0
+      },
+      "candidate": {
+        "failures": {
+          "lid before insertion": 7
+        },
+        "over_99": false,
+        "range": {
+          "error_mm": [
+            0.09,
+            0.96
+          ],
+          "images": [
+            1,
+            1
+          ],
+          "lid": [
+            0.0,
+            0.0
+          ],
+          "ticks": [
+            904,
+            1314
+          ],
+          "tilt": [
+            0.0,
+            0.0
+          ]
+        },
+        "rate": 0.9453125,
+        "seconds": 217.293,
+        "wins": 121
+      },
+      "gains": 121,
+      "losses": 0,
+      "n": 128
+    },
+    "bud/standard": {
+      "baseline": {
+        "failures": {
+          "no physical lift": 128
+        },
+        "over_99": false,
+        "range": {
+          "images": [
+            0,
+            0
+          ],
+          "ticks": [
+            30,
+            30
+          ]
+        },
+        "rate": 0.0,
+        "seconds": 6.668,
+        "wins": 0
+      },
+      "candidate": {
+        "failures": {
+          "lid before insertion": 8
+        },
+        "over_99": false,
+        "range": {
+          "error_mm": [
+            0.16,
+            4.07
+          ],
+          "images": [
+            1,
+            1
+          ],
+          "lid": [
+            0.0,
+            0.0
+          ],
+          "ticks": [
+            904,
+            1319
+          ],
+          "tilt": [
+            0.0,
+            0.0
+          ]
+        },
+        "rate": 0.9375,
+        "seconds": 215.744,
+        "wins": 120
+      },
+      "gains": 120,
+      "losses": 0,
+      "n": 128
+    },
+    "cube/shifted": {
+      "baseline": {
+        "failures": {
+          "no physical lift": 128
+        },
+        "over_99": false,
+        "range": {
+          "images": [
+            0,
+            0
+          ],
+          "ticks": [
+            30,
+            30
+          ]
+        },
+        "rate": 0.0,
+        "seconds": 6.604,
+        "wins": 0
+      },
+      "candidate": {
+        "failures": {},
+        "over_99": true,
+        "range": {
+          "angle": [
+            90.0,
+            90.0
+          ],
+          "core_deg": [
+            0.0,
+            0.71
+          ],
+          "error_mm": [
+            0.26,
+            0.5
+          ],
+          "images": [
+            1,
+            1
+          ],
+          "ticks": [
+            656,
+            713
+          ]
+        },
+        "rate": 1.0,
+        "seconds": 104.926,
+        "wins": 128
+      },
+      "gains": 128,
+      "losses": 0,
+      "n": 128
+    },
+    "cube/standard": {
+      "baseline": {
+        "failures": {
+          "no physical lift": 128
+        },
+        "over_99": false,
+        "range": {
+          "images": [
+            0,
+            0
+          ],
+          "ticks": [
+            30,
+            30
+          ]
+        },
+        "rate": 0.0,
+        "seconds": 6.697,
+        "wins": 0
+      },
+      "candidate": {
+        "failures": {},
+        "over_99": true,
+        "range": {
+          "angle": [
+            90.0,
+            90.0
+          ],
+          "core_deg": [
+            0.0,
+            0.76
+          ],
+          "error_mm": [
+            0.26,
+            0.48
+          ],
+          "images": [
+            1,
+            1
+          ],
+          "ticks": [
+            658,
+            712
+          ]
+        },
+        "rate": 1.0,
+        "seconds": 105.455,
+        "wins": 128
+      },
+      "gains": 128,
+      "losses": 0,
+      "n": 128
+    },
+    "disturbed/shifted": {
+      "baseline": {
+        "failures": {
+          "no physical lift": 128
+        },
+        "over_99": false,
+        "range": {
+          "images": [
+            0,
+            0
+          ],
+          "ticks": [
+            30,
+            30
+          ]
+        },
+        "rate": 0.0,
+        "seconds": 9.443,
+        "wins": 0
+      },
+      "candidate": {
+        "failures": {},
+        "over_99": true,
+        "range": {
+          "error_mm": [
+            0.0,
+            1.6
+          ],
+          "images": [
+            7,
+            7
+          ],
+          "push_mm": [
+            48.14,
+            72.18
+          ],
+          "ticks": [
+            2830,
+            3171
+          ],
+          "yaw": [
+            -2.07,
+            2.8
+          ]
+        },
+        "rate": 1.0,
+        "seconds": 471.46,
+        "wins": 128
+      },
+      "gains": 128,
+      "losses": 0,
+      "n": 128
+    },
+    "disturbed/standard": {
+      "baseline": {
+        "failures": {
+          "no physical lift": 128
+        },
+        "over_99": false,
+        "range": {
+          "images": [
+            0,
+            0
+          ],
+          "ticks": [
+            30,
+            30
+          ]
+        },
+        "rate": 0.0,
+        "seconds": 8.729,
+        "wins": 0
+      },
+      "candidate": {
+        "failures": {},
+        "over_99": true,
+        "range": {
+          "error_mm": [
+            0.01,
+            1.55
+          ],
+          "images": [
+            7,
+            7
+          ],
+          "push_mm": [
+            48.21,
+            72.22
+          ],
+          "ticks": [
+            2814,
+            3149
+          ],
+          "yaw": [
+            -2.2,
+            2.46
+          ]
+        },
+        "rate": 1.0,
+        "seconds": 491.009,
+        "wins": 128
+      },
+      "gains": 128,
+      "losses": 0,
+      "n": 128
+    },
+    "letters/shifted": {
+      "baseline": {
+        "failures": {
+          "no physical lift": 128
+        },
+        "over_99": false,
+        "range": {
+          "images": [
+            0,
+            0
+          ],
+          "ticks": [
+            30,
+            30
+          ]
+        },
+        "rate": 0.0,
+        "seconds": 8.965,
+        "wins": 0
+      },
+      "candidate": {
+        "failures": {},
+        "over_99": true,
+        "range": {
+          "error_mm": [
+            0.01,
+            1.63
+          ],
+          "images": [
+            5,
+            5
+          ],
+          "ticks": [
+            1973,
+            2360
+          ],
+          "yaw": [
+            -2.55,
+            2.59
+          ]
+        },
+        "rate": 1.0,
+        "seconds": 354.156,
+        "wins": 128
+      },
+      "gains": 128,
+      "losses": 0,
+      "n": 128
+    },
+    "letters/standard": {
+      "baseline": {
+        "failures": {
+          "no physical lift": 128
+        },
+        "over_99": false,
+        "range": {
+          "images": [
+            0,
+            0
+          ],
+          "ticks": [
+            30,
+            30
+          ]
+        },
+        "rate": 0.0,
+        "seconds": 8.448,
+        "wins": 0
+      },
+      "candidate": {
+        "failures": {},
+        "over_99": true,
+        "range": {
+          "error_mm": [
+            0.01,
+            1.65
+          ],
+          "images": [
+            5,
+            5
+          ],
+          "ticks": [
+            1991,
+            2350
+          ],
+          "yaw": [
+            -2.56,
+            2.68
+          ]
+        },
+        "rate": 1.0,
+        "seconds": 358.647,
+        "wins": 128
+      },
+      "gains": 128,
+      "losses": 0,
+      "n": 128
+    },
+    "markers/shifted": {
+      "baseline": {
+        "failures": {
+          "no physical lift": 128
+        },
+        "over_99": false,
+        "range": {
+          "images": [
+            0,
+            0
+          ],
+          "ticks": [
+            30,
+            30
+          ]
+        },
+        "rate": 0.0,
+        "seconds": 7.939,
+        "wins": 0
+      },
+      "candidate": {
+        "failures": {
+          "unsettled": 1
+        },
+        "over_99": true,
+        "range": {
+          "error_mm": [
+            11.57,
+            22.79
+          ],
+          "images": [
+            1,
+            1
+          ],
+          "ticks": [
+            1262,
+            1374
+          ],
+          "tilt": [
+            0.0,
+            0.05
+          ]
+        },
+        "rate": 0.9921875,
+        "seconds": 192.295,
+        "wins": 127
+      },
+      "gains": 127,
+      "losses": 0,
+      "n": 128
+    },
+    "markers/standard": {
+      "baseline": {
+        "failures": {
+          "no physical lift": 128
+        },
+        "over_99": false,
+        "range": {
+          "images": [
+            0,
+            0
+          ],
+          "ticks": [
+            30,
+            30
+          ]
+        },
+        "rate": 0.0,
+        "seconds": 8.427,
+        "wins": 0
+      },
+      "candidate": {
+        "failures": {},
+        "over_99": true,
+        "range": {
+          "error_mm": [
+            12.54,
+            22.81
+          ],
+          "images": [
+            1,
+            1
+          ],
+          "ticks": [
+            1279,
+            1356
+          ],
+          "tilt": [
+            0.0,
+            0.01
+          ]
+        },
+        "rate": 1.0,
+        "seconds": 196.149,
+        "wins": 128
+      },
+      "gains": 128,
+      "losses": 0,
+      "n": 128
+    }
+  },
+  "checks": {
+    "each_cell_over_99": false,
+    "frozen_files_verified": true,
+    "full_coverage": true,
+    "idle_zero": true,
+    "improves_each_cell": true,
+    "pair_integrity": true,
+    "source_bytes": true,
+    "source_review": true
+  },
+  "decision": "reject",
+  "end_sha256": "e00adbbf1ff05194b5a3b1fe3a3f5658c8671bd2ba3ef324fcc86804df69d84e",
+  "evaluator_sha256": "d9a506a842eef777b5c63d3a77696ce8f14fedc53cbd10bfd367ad4634320113",
+  "holdout_sha256": "4e1954e2831c93570bba7ca8081eae6f2715dfe43297b279f46df9c3dc995ed7",
+  "ledger": "6d2c5a33fdad0a622b19c64aae6a34aaca040507d120f5f3ce6f35f54d562ec4",
+  "lock": "cf20b17a0464e0b3589171ac0436bdc02e0cc2f79186271f34f91b704ce2025e",
+  "manifest_sha256": "52638bb54c2936c38dedfb1d0aca4bf125a93fbbb003fe3ea163439d6ff7db00",
+  "max_cell_wins": 128,
+  "min_cell_wins": 120,
+  "numerical_pass": false,
+  "pairs": 1280,
+  "practice": false,
+  "protocol_sha256": "2a3e9e34e6732bdb6c28e6050db9fb30cc66e8f77204a5ee63bb8bd4e5897c4b",
+  "receipt_digest": "9ae071f290556aacffd53aab41f527d02f36d353b96baad68dad587d644e265c",
+  "recoveries": 1,
+  "scope": "Paired local MuJoCo simulation. Contacts sampled at 100 Hz. Observed rates only.",
+  "seal_sha256": "51e21d2d5f365cdd80cf2c5104e846c6d48c11ec54da93bf1bcf756b7ce53a58",
+  "sides": 2560,
+  "total_failures": 16,
+  "total_wins": 1264,
+  "verdict_sha256": "317824de91cebcb4294ffdd315bfa8da24621a607595688e4be5b42012ac116e",
+  "wall_seconds": 749.429,
+  "workers": 4
+}

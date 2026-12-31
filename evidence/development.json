@@ -1,0 +1,122 @@
+{
+  "public_seeds": [
+    40,
+    51
+  ],
+  "versions": {
+    "idle": {
+      "bytes": 101,
+      "sha256": "b477d6be675405989c954b0985cda951ddbf01de7fc336f5cd2173831847eb67",
+      "n": 120,
+      "wins": 0,
+      "failures": {
+        "no physical lift": 120
+      },
+      "max_ticks": 30,
+      "max_images": 0
+    },
+    "A": {
+      "bytes": 3531,
+      "sha256": "4acc8d4de5c8262e47faa01bc783354551fe10a3bc1a87ac0f77eecdbb5aaed1",
+      "n": 120,
+      "wins": 119,
+      "failures": [
+        {
+          "task": "markers",
+          "shift": true,
+          "seed": 46,
+          "passed": false,
+          "reason": "markers",
+          "ticks": 1699,
+          "images": 1,
+          "lifts": [
+            381,
+            376
+          ],
+          "hands": 3,
+          "xyz": [
+            [
+              -44.5,
+              -113.98,
+              95.33
+            ],
+            [
+              -29.39,
+              -132.92,
+              78.03
+            ]
+          ],
+          "tilt": [
+            19.33,
+            43.16
+          ],
+          "error_mm": [
+            41.88,
+            43.95
+          ]
+        }
+      ],
+      "max_ticks": 3338,
+      "max_images": 7
+    },
+    "B": {
+      "bytes": 3274,
+      "sha256": "e0c2c6828c94756515987e1d00b4753c7d5509d7fe8c56d4a6a04e8f85c35c84",
+      "n": 120,
+      "wins": 120,
+      "failures": [],
+      "max_ticks": 3153,
+      "max_images": 7
+    }
+  },
+  "development_choice": "B",
+  "probe_seeds": [
+    620,
+    639
+  ],
+  "probe": {
+    "n": 40,
+    "wins": 40,
+    "failures": [],
+    "max_ticks": 3119,
+    "max_images": 7
+  },
+  "paired_example": {
+    "task": "markers",
+    "shift": true,
+    "seed": 46,
+    "passed": true,
+    "reason": "ok",
+    "ticks": 1333,
+    "images": 1,
+    "lifts": [
+      287,
+      321
+    ],
+    "hands": 3,
+    "xyz": [
+      [
+        -21.46,
+        -94.99,
+        98.0
+      ],
+      [
+        14.33,
+        -95.0,
+        98.0
+      ]
+    ],
+    "tilt": [
+      0.0,
+      0.01
+    ],
+    "error_mm": [
+      14.3,
+      21.49
+    ]
+  },
+  "lock": {
+    "bytes": 610,
+    "sha256": "52638bb54c2936c38dedfb1d0aca4bf125a93fbbb003fe3ea163439d6ff7db00"
+  }
+}

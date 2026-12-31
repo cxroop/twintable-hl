@@ -1,0 +1,684 @@
+[
+  {
+    "idle": {
+      "hands": 0,
+      "images": 0,
+      "lifts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": false,
+      "reason": "no physical lift",
+      "seed": 20000,
+      "shift": false,
+      "task": "letters",
+      "ticks": 30,
+      "xyz": [
+        [
+          -66.07,
+          107.18,
+          11.0
+        ],
+        [
+          51.33,
+          69.11,
+          11.0
+        ],
+        [
+          -171.31,
+          116.09,
+          11.0
+        ],
+        [
+          170.76,
+          119.95,
+          11.0
+        ]
+      ]
+    },
+    "candidate": {
+      "error_mm": [
+        0.23,
+        0.54,
+        0.14,
+        0.21
+      ],
+      "hands": 3,
+      "images": 5,
+      "lifts": [
+        149,
+        134,
+        187,
+        153
+      ],
+      "passed": true,
+      "push_mm": [],
+      "reason": "ok",
+      "seed": 20000,
+      "shift": false,
+      "task": "letters",
+      "ticks": 2211,
+      "xyz": [
+        [
+          -103.82,
+          -121.09,
+          11.0
+        ],
+        [
+          -23.51,
+          -121.09,
+          11.0
+        ],
+        [
+          55.81,
+          -121.09,
+          11.0
+        ],
+        [
+          136.16,
+          -121.09,
+          11.0
+        ]
+      ],
+      "yaw": [
+        -0.07,
+        -0.19,
+        0.13,
+        -0.05
+      ]
+    }
+  },
+  {
+    "idle": {
+      "hands": 0,
+      "images": 0,
+      "lifts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": false,
+      "reason": "no physical lift",
+      "seed": 20001,
+      "shift": true,
+      "task": "letters",
+      "ticks": 30,
+      "xyz": [
+        [
+          64.9,
+          103.74,
+          11.0
+        ],
+        [
+          169.41,
+          113.45,
+          11.0
+        ],
+        [
+          -60.32,
+          116.14,
+          11.0
+        ],
+        [
+          -186.84,
+          78.94,
+          11.0
+        ]
+      ]
+    },
+    "candidate": {
+      "error_mm": [
+        0.28,
+        0.14,
+        1.08,
+        0.57
+      ],
+      "hands": 3,
+      "images": 5,
+      "lifts": [
+        166,
+        175,
+        160,
+        206
+      ],
+      "passed": true,
+      "push_mm": [],
+      "reason": "ok",
+      "seed": 20001,
+      "shift": true,
+      "task": "letters",
+      "ticks": 2320,
+      "xyz": [
+        [
+          -102.42,
+          -114.87,
+          11.0
+        ],
+        [
+          -22.84,
+          -114.87,
+          11.0
+        ],
+        [
+          56.22,
+          -114.89,
+          11.0
+        ],
+        [
+          136.74,
+          -114.87,
+          11.0
+        ]
+      ],
+      "yaw": [
+        -0.35,
+        -0.14,
+        0.55,
+        0.27
+      ]
+    }
+  },
+  {
+    "idle": {
+      "hands": 0,
+      "images": 0,
+      "lifts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": false,
+      "reason": "no physical lift",
+      "seed": 20002,
+      "shift": false,
+      "task": "disturbed",
+      "ticks": 30,
+      "xyz": [
+        [
+          -167.38,
+          71.27,
+          11.0
+        ],
+        [
+          -57.86,
+          107.69,
+          11.0
+        ],
+        [
+          180.65,
+          119.66,
+          11.0
+        ],
+        [
+          62.9,
+          76.94,
+          11.0
+        ]
+      ]
+    },
+    "candidate": {
+      "error_mm": [
+        0.11,
+        0.21,
+        1.08,
+        0.58
+      ],
+      "hands": 3,
+      "images": 7,
+      "lifts": [
+        217,
+        226,
+        164,
+        140
+      ],
+      "passed": true,
+      "push_mm": [
+        65.35,
+        67.21
+      ],
+      "reason": "ok",
+      "seed": 20002,
+      "shift": false,
+      "task": "disturbed",
+      "ticks": 2871,
+      "xyz": [
+        [
+          -105.75,
+          -118.25,
+          11.0
+        ],
+        [
+          -25.6,
+          -118.25,
+          11.0
+        ],
+        [
+          55.31,
+          -118.27,
+          11.0
+        ],
+        [
+          133.66,
+          -118.25,
+          11.0
+        ]
+      ],
+      "yaw": [
+        0.01,
+        -0.02,
+        -0.89,
+        0.27
+      ]
+    }
+  },
+  {
+    "idle": {
+      "hands": 0,
+      "images": 0,
+      "lifts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": false,
+      "reason": "no physical lift",
+      "seed": 20003,
+      "shift": true,
+      "task": "disturbed",
+      "ticks": 30,
+      "xyz": [
+        [
+          -159.99,
+          68.05,
+          11.0
+        ],
+        [
+          188.39,
+          97.08,
+          11.0
+        ],
+        [
+          63.61,
+          96.11,
+          11.0
+        ],
+        [
+          -38.37,
+          78.86,
+          11.0
+        ]
+      ]
+    },
+    "candidate": {
+      "error_mm": [
+        0.2,
+        0.1,
+        0.09,
+        1.44
+      ],
+      "hands": 3,
+      "images": 7,
+      "lifts": [
+        212,
+        253,
+        130,
+        159
+      ],
+      "passed": true,
+      "push_mm": [
+        59.76,
+        65.49
+      ],
+      "reason": "ok",
+      "seed": 20003,
+      "shift": true,
+      "task": "disturbed",
+      "ticks": 2918,
+      "xyz": [
+        [
+          -92.22,
+          -98.96,
+          11.0
+        ],
+        [
+          -12.43,
+          -98.96,
+          11.0
+        ],
+        [
+          67.61,
+          -98.96,
+          11.0
+        ],
+        [
+          146.17,
+          -99.02,
+          11.0
+        ]
+      ],
+      "yaw": [
+        -0.07,
+        0.06,
+        0.01,
+        2.07
+      ]
+    }
+  },
+  {
+    "idle": {
+      "hands": 0,
+      "images": 0,
+      "lifts": [
+        0
+      ],
+      "passed": false,
+      "reason": "no physical lift",
+      "seed": 20004,
+      "shift": false,
+      "task": "cube",
+      "ticks": 30,
+      "xyz": [
+        [
+          27.55,
+          14.1,
+          30.0
+        ]
+      ]
+    },
+    "candidate": {
+      "angle": 90.0,
+      "core_deg": 0.09,
+      "error_mm": 0.28,
+      "hands": 3,
+      "images": 1,
+      "lifts": [
+        262
+      ],
+      "passed": true,
+      "reason": "ok",
+      "seed": 20004,
+      "shift": false,
+      "task": "cube",
+      "ticks": 675,
+      "xyz": [
+        [
+          27.28,
+          14.17,
+          30.0
+        ]
+      ]
+    }
+  },
+  {
+    "idle": {
+      "hands": 0,
+      "images": 0,
+      "lifts": [
+        0
+      ],
+      "passed": false,
+      "reason": "no physical lift",
+      "seed": 20005,
+      "shift": true,
+      "task": "cube",
+      "ticks": 30,
+      "xyz": [
+        [
+          -25.59,
+          -32.22,
+          30.0
+        ]
+      ]
+    },
+    "candidate": {
+      "angle": 90.0,
+      "core_deg": 0.11,
+      "error_mm": 0.26,
+      "hands": 3,
+      "images": 1,
+      "lifts": [
+        262
+      ],
+      "passed": true,
+      "reason": "ok",
+      "seed": 20005,
+      "shift": true,
+      "task": "cube",
+      "ticks": 682,
+      "xyz": [
+        [
+          -25.84,
+          -32.3,
+          30.0
+        ]
+      ]
+    }
+  },
+  {
+    "idle": {
+      "hands": 0,
+      "images": 0,
+      "lifts": [
+        0,
+        0
+      ],
+      "passed": false,
+      "reason": "no physical lift",
+      "seed": 20006,
+      "shift": false,
+      "task": "markers",
+      "ticks": 30,
+      "xyz": [
+        [
+          -139.07,
+          44.38,
+          10.28
+        ],
+        [
+          184.88,
+          49.33,
+          10.28
+        ]
+      ]
+    },
+    "candidate": {
+      "error_mm": [
+        14.28,
+        21.21
+      ],
+      "hands": 3,
+      "images": 1,
+      "lifts": [
+        261,
+        301
+      ],
+      "passed": true,
+      "reason": "ok",
+      "seed": 20006,
+      "shift": false,
+      "task": "markers",
+      "ticks": 1313,
+      "tilt": [
+        0.0,
+        0.01
+      ],
+      "xyz": [
+        [
+          -43.39,
+          -107.34,
+          98.0
+        ],
+        [
+          -7.9,
+          -107.33,
+          98.0
+        ]
+      ]
+    }
+  },
+  {
+    "idle": {
+      "hands": 0,
+      "images": 0,
+      "lifts": [
+        0,
+        0
+      ],
+      "passed": false,
+      "reason": "no physical lift",
+      "seed": 20007,
+      "shift": true,
+      "task": "markers",
+      "ticks": 30,
+      "xyz": [
+        [
+          -198.64,
+          62.59,
+          10.28
+        ],
+        [
+          178.83,
+          80.22,
+          10.28
+        ]
+      ]
+    },
+    "candidate": {
+      "error_mm": [
+        13.68,
+        21.22
+      ],
+      "hands": 3,
+      "images": 1,
+      "lifts": [
+        302,
+        292
+      ],
+      "passed": true,
+      "reason": "ok",
+      "seed": 20007,
+      "shift": true,
+      "task": "markers",
+      "ticks": 1327,
+      "tilt": [
+        0.0,
+        0.01
+      ],
+      "xyz": [
+        [
+          -3.71,
+          -99.95,
+          98.0
+        ],
+        [
+          31.19,
+          -99.95,
+          98.0
+        ]
+      ]
+    }
+  },
+  {
+    "idle": {
+      "hands": 0,
+      "images": 0,
+      "lifts": [
+        0
+      ],
+      "passed": false,
+      "reason": "no physical lift",
+      "seed": 20008,
+      "shift": false,
+      "task": "bud",
+      "ticks": 30,
+      "xyz": [
+        [
+          -79.32,
+          22.71,
+          9.0
+        ]
+      ]
+    },
+    "candidate": {
+      "error_mm": [
+        0.69
+      ],
+      "hands": 1,
+      "images": 1,
+      "lid": 0.0,
+      "lifts": [
+        276
+      ],
+      "passed": true,
+      "reason": "ok",
+      "seed": 20008,
+      "shift": false,
+      "task": "bud",
+      "ticks": 1293,
+      "tilt": [
+        0.0
+      ],
+      "xyz": [
+        [
+          115.46,
+          -8.17,
+          43.0
+        ]
+      ]
+    }
+  },
+  {
+    "idle": {
+      "hands": 0,
+      "images": 0,
+      "lifts": [
+        0
+      ],
+      "passed": false,
+      "reason": "no physical lift",
+      "seed": 20009,
+      "shift": true,
+      "task": "bud",
+      "ticks": 30,
+      "xyz": [
+        [
+          -138.12,
+          -39.34,
+          9.0
+        ]
+      ]
+    },
+    "candidate": {
+      "error_mm": [
+        0.51
+      ],
+      "hands": 1,
+      "images": 1,
+      "lid": 0.0,
+      "lifts": [
+        296
+      ],
+      "passed": true,
+      "reason": "ok",
+      "seed": 20009,
+      "shift": true,
+      "task": "bud",
+      "ticks": 1326,
+      "tilt": [
+        0.0
+      ],
+      "xyz": [
+        [
+          95.14,
+          -32.85,
+          43.0
+        ]
+      ]
+    }
+  }
+]
